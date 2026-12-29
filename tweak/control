@@ -1,6 +1,6 @@
 Package: com.namkhanh.carplaypro
 Name: CarPlay Pro
-Version: 1.0.6
+Version: 1.0.7
 Architecture: iphoneos-arm64
 Description: Đưa app xe dịch vụ (Grab, be, Green SM), YouTube, TikTok lên màn hình CarPlay, chia đôi màn hình, bong bóng tốc độ, dùng khi iPhone khoá. Hỗ trợ iOS 15–18 (Rootless & RootHide).
 Maintainer: Your Name <you@example.com>

@@ -17,5 +17,5 @@ CarPlayPro_FRAMEWORKS = UIKit Foundation CoreGraphics AVFoundation CoreLocation 
 
 include $(THEOS_MAKE_PATH)/tweak.mk
 
-SUBPROJECTS += CarPlayProPrefs
+SUBPROJECTS += CarPlayProPrefs CarPlayProApp
 include $(THEOS_MAKE_PATH)/aggregate.mk
