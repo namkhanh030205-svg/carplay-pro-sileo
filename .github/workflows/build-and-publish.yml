@@ -15,17 +15,35 @@ jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        scheme: [ rootless, roothide ]
+        scheme: [ rootless ]
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Theos
-        uses: theos/actions@v1
-        with:
-          sdk-version: 16.5
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y build-essential fakeroot rsync curl perl git xz-utils zstd dpkg-dev bzip2 libtinfo6 libxml2 libstdc++6 python3
+
+      - name: Install Theos, Linux toolchain & iOS 16.5 SDK
+        run: |
+          export THEOS="$HOME/theos"
+          echo "THEOS=$THEOS" >> "$GITHUB_ENV"
+          git clone --recursive https://github.com/theos/theos.git "$THEOS"
+          mkdir -p "$THEOS/toolchain" "$THEOS/sdks"
+          # Download prebuilt Linux x86_64 iOS toolchain from Theos releases
+          TOOLCHAIN_URL=$(curl -s https://api.github.com/repos/theos/theos/releases/latest | grep -oE 'https://[^"]*linux-x86_64[^"]*\.tar\.xz' | head -n1 || true)
+          if [ -z "$TOOLCHAIN_URL" ]; then
+            TOOLCHAIN_URL="https://github.com/L1ghtmann/llvm-project/releases/latest/download/iOSToolchain-x86_64.tar.xz"
+          fi
+          echo "Using toolchain: $TOOLCHAIN_URL"
+          curl -fL "$TOOLCHAIN_URL" | tar -xJf - -C "$THEOS/toolchain"
+          # Download iOS 16.5 SDK (patched)
+          curl -fL "https://github.com/theos/sdks/archive/refs/heads/master.tar.gz" | tar -xzf - -C "$THEOS/sdks" --strip-components=1 --wildcards "*/iPhoneOS16.5.sdk"
+          ls -la "$THEOS/sdks" "$THEOS/toolchain"
 
       - name: Build .deb (${{ matrix.scheme }})
         working-directory: tweak
@@ -58,6 +76,7 @@ jobs:
       - name: Copy .deb files and rebuild Sileo index
         run: |
           mkdir -p debs
+          rm -f debs/*.deb
           find downloaded-debs -name "*.deb" -exec cp {} debs/ \;
           ls -la debs/
           bash build-repo.sh
