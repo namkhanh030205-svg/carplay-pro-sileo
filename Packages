@@ -1,14 +1,18 @@
 Package: com.namkhanh.carplaypro
-Name: CarPlay Pro
 Version: 1.0.6
 Architecture: iphoneos-arm64
-Description: Làm được những gì CarPlay thường không làm được. Hỗ trợ iOS 15 đến iOS 18, RootHide và Rootless.
-Maintainer: CarPlay Pro
-Author: CarPlay Pro
-Section: Tweaks
-Depiction: https://namkhanh030205-svg.github.io/carplay-pro-sileo/
-SileoDepiction: https://namkhanh030205-svg.github.io/carplay-pro-sileo/depictions/carplaypro.json
+Maintainer: Your Name <you@example.com>
+Installed-Size: 380
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/com.namkhanh.carplaypro_1.0.6_iphoneos-arm64.deb
-Size: 0
-MD5sum: 00000000000000000000000000000000
-SHA256: 0000000000000000000000000000000000000000000000000000000000000000
+Size: 16264
+MD5sum: 7bbf43cf6de45a52899485a58b942ccc
+SHA1: 6cf62efb6bc2319d2f4532190fc6bcae9c2af515
+SHA256: 527b434064ce43f62fabac83bda744b71d8db7e73e6b1392c194b6473217ec0f
+Section: Tweaks
+Description: Đưa app xe dịch vụ (Grab, be, Green SM), YouTube, TikTok lên màn hình CarPlay, chia đôi màn hình, bong bóng tốc độ, dùng khi iPhone khoá. Hỗ trợ iOS 15–18 (Rootless & RootHide).
+Author: Your Name <you@example.com>
+Depiction: https://namkhanh030205-svg.github.io/carplay-pro-sileo/
+Name: CarPlay Pro
+Sileodepiction: https://namkhanh030205-svg.github.io/carplay-pro-sileo/depictions/carplaypro.json
+
