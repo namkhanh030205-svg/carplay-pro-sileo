@@ -7,10 +7,10 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: CarPlay Pro — Đưa app xe dịch vụ, YouTube, TikTok lên màn hình xe, chia đôi màn hình, dùng được khi iPhone khoá.
 MD5Sum:
- 878a798d6efd1f300d636b7fd885e5ef 885 Packages
- 6c05781aa3a869f3ca035b9c6e1ed46e 608 Packages.gz
- 5b801559b76728efdca2a347ccb675a0 683 Packages.bz2
+ 129d16d93ef3c3d453ebc054d00399b3 885 Packages
+ faebecf17b2a6549fecdfb1caf3d7f3e 608 Packages.gz
+ 35d2400cbfdaf4590d9356f4253a09a8 693 Packages.bz2
 SHA256:
- c5541089442da24057257e09c909291a6c68ba8e67cbdaa73115338943889e0e 885 Packages
- e506ef858ff6bdee8c952a10b9d69102d6331aa28ff44313ada3559103ab1689 608 Packages.gz
- 40feb0f4121f6131142a2622639d63336946fee1c5d9f0b551ff6a478b3f955a 683 Packages.bz2
+ 9abf4e5b1065f49ceb193b2b2bcefa1911724d712d54f5fbf4df133e7a8b953e 885 Packages
+ 504fb919f538e8699807987b3c91735245e2ad81e141b4020985514b6e9f546f 608 Packages.gz
+ 49f2ad1099946e9611fd1f479ea4a2b42d35edda6b79be6be9b1561cf9976e94 693 Packages.bz2

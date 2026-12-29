@@ -1,14 +1,14 @@
 Package: com.namkhanh.carplaypro
-Version: 1.0.6
+Version: 1.0.7
 Architecture: iphoneos-arm64
 Maintainer: Your Name <you@example.com>
-Installed-Size: 380
+Installed-Size: 600
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.namkhanh.carplaypro_1.0.6_iphoneos-arm64.deb
-Size: 16264
-MD5sum: 7bbf43cf6de45a52899485a58b942ccc
-SHA1: 6cf62efb6bc2319d2f4532190fc6bcae9c2af515
-SHA256: 527b434064ce43f62fabac83bda744b71d8db7e73e6b1392c194b6473217ec0f
+Filename: debs/com.namkhanh.carplaypro_1.0.7_iphoneos-arm64.deb
+Size: 33622
+MD5sum: ab4bd0e57fa2de2db25ac1e9330d58c3
+SHA1: bfdf9b6abbf09f2d1e072cdb638e5e79e4a64be6
+SHA256: 2cf5eea7435804a6dcde81bb67675cc62381a8ada70799ae5c624ee68cb4640f
 Section: Tweaks
 Description: Đưa app xe dịch vụ (Grab, be, Green SM), YouTube, TikTok lên màn hình CarPlay, chia đôi màn hình, bong bóng tốc độ, dùng khi iPhone khoá. Hỗ trợ iOS 15–18 (Rootless & RootHide).
 Author: Your Name <you@example.com>
