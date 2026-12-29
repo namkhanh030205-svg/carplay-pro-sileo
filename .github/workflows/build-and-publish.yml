@@ -1,0 +1,75 @@
+name: Build .deb & Publish Sileo Repo
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'tweak/**'
+      - '.github/workflows/build-and-publish.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-latest
+    strategy:
+      matrix:
+        scheme: [ rootless, roothide ]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Theos
+        uses: theos/actions@v1
+        with:
+          sdk-version: 16.5
+
+      - name: Build .deb (${{ matrix.scheme }})
+        working-directory: tweak
+        run: |
+          THEOS_PACKAGE_SCHEME=${{ matrix.scheme }} make clean package FINALPACKAGE=1
+
+      - name: Upload .deb artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CarPlayPro-${{ matrix.scheme }}
+          path: tweak/packages/*.deb
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dpkg-dev & bzip2
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y dpkg-dev bzip2
+
+      - name: Download built .deb artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: downloaded-debs
+
+      - name: Copy .deb files and rebuild Sileo index
+        run: |
+          mkdir -p debs
+          find downloaded-debs -name "*.deb" -exec cp {} debs/ \;
+          ls -la debs/
+          bash build-repo.sh
+
+      - name: Commit updated debs & Sileo indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add debs/ Packages Packages.gz Packages.bz2 Release
+          if git diff --cached --quiet; then
+            echo "No repo index changes to commit."
+          else
+            git commit -m "chore: update built .deb packages and Sileo index [skip ci]"
+            git push
+          fi

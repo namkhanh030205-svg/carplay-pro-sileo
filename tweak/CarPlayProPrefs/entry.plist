@@ -1,0 +1,9 @@
+{
+  entry = {
+    bundle = CarPlayProPrefs;
+    cell = PSLinkCell;
+    detail = CPRootListController;
+    isController = 1;
+    label = "CarPlay Pro";
+  };
+}

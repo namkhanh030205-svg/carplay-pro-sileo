@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>title</key>
+  <string>CarPlay Pro</string>
+  <key>items</key>
+  <array>
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Chung</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>default</key><true/>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>enabled</string>
+      <key>label</key><string>Bật CarPlay Pro</string>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>default</key><true/>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>keepActiveWhenLocked</string>
+      <key>label</key><string>Hoạt động khi iPhone khoá</string>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>default</key><true/>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>splitScreenEnabled</string>
+      <key>label</key><string>Chia đôi màn hình</string>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>default</key><true/>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>voiceAssistantEnabled</string>
+      <key>label</key><string>Trợ lý giọng nói (1 chạm)</string>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Bong bóng tốc độ</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>default</key><true/>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>speedBubbleEnabled</string>
+      <key>label</key><string>Hiện bong bóng tốc độ</string>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSegmentCell</string>
+      <key>default</key><integer>60</integer>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>speedLimit</string>
+      <key>validValues</key>
+      <array><integer>50</integer><integer>60</integer><integer>80</integer><integer>100</integer></array>
+      <key>validTitles</key>
+      <array><string>50</string><string>60</string><string>80</string><string>100</string></array>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+      <key>label</key><string>Giao diện &amp; Âm thanh</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>default</key><false/>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>hideAppLabels</string>
+      <key>label</key><string>Ẩn tên ứng dụng</string>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSSwitchCell</string>
+      <key>default</key><true/>
+      <key>defaults</key><string>com.namkhanh.carplaypro.prefs</string>
+      <key>key</key><string>welcomeSoundEnabled</string>
+      <key>label</key><string>Âm chào khi lên/xuống xe</string>
+      <key>PostNotification</key><string>com.namkhanh.carplaypro.prefs/ReloadPrefs</string>
+    </dict>
+
+    <dict>
+      <key>cell</key><string>PSGroupCell</string>
+    </dict>
+    <dict>
+      <key>cell</key><string>PSButtonCell</string>
+      <key>action</key><string>respring</string>
+      <key>label</key><string>Áp dụng &amp; Respring</string>
+    </dict>
+  </array>
+</dict>
+</plist>

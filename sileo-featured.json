@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{296, 148}",
+  "itemCornerRadius": 8,
+  "banners": [
+    {
+      "url": "https://namkhanh030205-svg.github.io/carplay-pro-sileo/",
+      "title": "CarPlay Pro",
+      "package": "com.namkhanh.carplaypro",
+      "hideShadow": false
+    }
+  ]
+}

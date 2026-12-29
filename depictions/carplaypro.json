@@ -1,0 +1,88 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "",
+  "tintColor": "#00674c",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Chi tiết",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### CarPlay Pro\n**Làm được những gì CarPlay thường không làm được.**\n\n- **Đưa app chạy xe dịch vụ lên màn hình xe:** Grab Driver, be, Green SM… Nhận cuốc, xem bản đồ và điều hướng ngay trên màn hình xe, không cần cầm điện thoại.\n- Đưa bất kỳ app nào khác lên xe: YouTube, TikTok, VTVgo…\n- Chia đôi màn hình, chạy hai app cùng lúc, kéo vạch chia to nhỏ và đổi chỗ hai ô.\n- Vẫn dùng bình thường khi iPhone khoá bằng mật khẩu.\n- Bong bóng tốc độ hiện tốc độ, biển giới hạn và cảnh báo phía trước, viền đỏ khi chạy quá tốc độ.\n- Navitel chạy nền vẫn đọc cảnh báo, phát trộn với nhạc.\n- Âm chào riêng khi lên xe và xuống xe.\n- Chỉnh mọi thứ ngay trên màn hình xe. Hỗ trợ iOS 15 đến 18, RootHide và Rootless."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Tương thích"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "CarPlay Pro hỗ trợ **iOS 15 đến iOS 18**, **RootHide** và **Rootless**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Dùng thử và kích hoạt"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Mở **CarPlay Pro → Giấy phép** để bắt đầu dùng thử miễn phí 7 ngày, mua bản quyền hoặc nhập mã kích hoạt. Cần Internet khi kích hoạt.\n\n- Giấy phép 1 năm — **100.000đ**\n- Giấy phép vĩnh viễn — **300.000đ**"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Liên hệ qua Facebook",
+          "action": "https://www.facebook.com/share/1A3JKQvYsB/?mibextid=wwXIfr"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Liên hệ qua TikTok",
+          "action": "https://www.tiktok.com/@henrydatcarplay"
+        }
+      ]
+    },
+    {
+      "tabname": "Thay đổi",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Mới trong bản 1.0.6"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Bảo vệ bản quyền chắc hơn,** chống sao chép tốt hơn.\n- **Bật ra lệnh giọng nói chỉ với 1 chạm.**\n- **Mục “Key của bạn”.** Mở trang Bản quyền để xem và lưu key.\n- **Người dùng thử cũng có giọng nói.**"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Có từ bản 1.0.5"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Biến iPhone thành bàn di chuột.**\n- **Gõ tiếng Việt có dấu trên màn hình xe (Telex).**\n- **Green SM dùng bàn phím của iPhone trên xe.**\n- **TikTok hiện trọn video ở giữa.**\n- **YouTube mở lại bình thường sau khi tìm kiếm.**\n- **Mở ứng dụng gọn hơn khi iPhone đang khoá.**\n- **Màn hình xe thoáng hơn.**\n- **Mua bản quyền ngay trong app.**"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Có từ bản 1.0.4"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Mã QR nhận tiền trên màn hình xe.**\n- **Tự chọn lưới biểu tượng trên xe.**\n- **Mở nhanh Cài đặt CarPlay của iPhone.**\n- **Tiếng Việt và tiếng Anh.**\n- **iSTB mở rộng hết ô trên iOS 15.**\n- **Sửa Navitel bị vạch đen.**"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Có từ bản 1.0.3"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Hình nền CarPlay của riêng bạn.**\n- **Trợ lý giọng nói tiếng Việt.**\n- **Điều khiển TikTok bằng vô lăng.**\n- **Nhiều kiểu chia màn hình.**\n- **Grab và Green SM mở đầy màn hình xe.**\n- **Dẫn đường từ Zalo.**\n- **Âm thanh chào của riêng bạn.**\n- **Âm chào Lên Xe, Xuống Xe nhận nhiều loại file hơn.**\n- **Google Maps dễ dùng hơn.**"
+        }
+      ]
+    }
+  ]
+}

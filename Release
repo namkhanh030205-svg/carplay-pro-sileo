@@ -1,0 +1,16 @@
+Origin: CarPlay Pro
+Label: CarPlay Pro
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: CarPlay Pro — Đưa app xe dịch vụ, YouTube, TikTok lên màn hình xe, chia đôi màn hình, dùng được khi iPhone khoá.
+MD5Sum:
+ f4aae539236942b1aae415b80b4a7d87 641 Packages
+ 54f8a5830083110e872f48b57595543a 355 Packages.gz
+ bc445e6592b2e048f247b9d1c9ee716e 410 Packages.bz2
+SHA256:
+ 4e230b9904d35c60af4970cefff1a97b05089f634c70cac4a3c9ec49a4c8d984 641 Packages
+ 41bb9e70284aeefe62ba3d1d3bcedabaebc5c08eaf1f35273912e2ab7bdb3107 355 Packages.gz
+ 2bbaa744d145538539b73f7cc3f0152451c568f0b7e53a5f1589fd64b306c3c0 410 Packages.bz2
